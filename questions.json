@@ -1,0 +1,54 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "What was special about the pencil?",
+    "options": [
+      "It was very long",
+      "It sparkled in the light",
+      "It was broken"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "What did Olly draw first?",
+    "options": [
+      "A bird",
+      "An apple",
+      "A puppy"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Why did Olly stop drawing too much?",
+    "options": [
+      "He got tired",
+      "The classroom would get messy",
+      "The pencil broke"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "What did Olly do at the end?",
+    "options": [
+      "He threw the pencil away",
+      "He gave the pencil to a friend",
+      "He kept the pencil safe"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5",
+    "question": "What is the moral of the story?",
+    "options": [
+      "Magic should be used in class only",
+      "We should use special things wisely and responsibly",
+      "Drawing is the most fun activity"
+    ],
+    "correct": 1
+  }
+
+
+]
